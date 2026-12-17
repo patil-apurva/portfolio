@@ -57,9 +57,12 @@
               <td style="padding:0px;width:100%;vertical-align:middle">
                 <h2 style="text-align: center;">Recent News</h2>
                 <p style="text-align: justify;">
-                  Updated Apr 13, 2026.
+                  Updated Dec 16, 2026.
                 </p>
                 <ul>
+                  <li style="text-align: justify;">
+                    Dec 10, 2026: Our paper titled "Strong Duality and Dual Ascent Approach to Continuous-Time Chance-Constrained Stochastic Optimal Control" has been accepted for publication in IEEE Transactions on Automatic Control (TAC). [<a href="https://ieeexplore.ieee.org/document/11816503">Paper</a>].
+                  </li>
                   <li style="text-align: justify;">
                     Apr 13, 2026: Started working as a Machine Learning Engineer on the Prediction team at <a href="https://www.motional.com/">Motional</a>.
                   </li>
@@ -84,7 +87,7 @@
                   <li style="text-align: justify;">
                     Jan 16, 2025: Our paper titled "Task Hierarchical Control via Null-Space Projection and Path Integral Approach" was accepted at American Control Conference (ACC) 2025. [<a href="https://arxiv.org/abs/2503.22574">arXiv</a>] 
                   </li>
-                  <li style="text-align: justify;">
+                  <!-- <li style="text-align: justify;">
                     Dec 16, 2024: Presented our work on sample complexity analysis of path integral control at CDC 2024. [<a href="data/Sample_Complexity_of_PI_Presentation_CDC_2024.pdf">Slides</a>] [<a href="https://ieeexplore.ieee.org/document/10556579">Paper</a>] 
                   </li>
                   <li style="text-align: justify;">
@@ -95,7 +98,7 @@
                   </li>
                   <li style="text-align: justify;">
                     May 26, 2024: Our paper titled "Discrete-Time Stochastic LQR via Path Integral Control and Its Sample Complexity Analysis" was accepted in IEEE Control Systems Letters (L-CSS). [<a href="https://ieeexplore.ieee.org/document/10556579">Paper</a>] 
-                  </li>
+                  </li> -->
                   <!-- <li style="text-align: justify;">
                     Dec 14, 2023: Presented our work on risk-minimizing two-player zero-sum game at CDC 2023. [<a href="data/CDC_23_presentation__zero_sum_game.pdf">Slides</a>] [<a href="https://ieeexplore.ieee.org/abstract/document/10383399">Paper</a>] 
                   </li> -->
@@ -144,6 +147,46 @@
                 <p></p>
                 <p style="text-align: justify;">
                   Stochastic Optimal Control (SOC) problems arise in systems influenced by uncertainty, such as autonomous robots or financial models. Traditional methods like dynamic programming are often intractable for high-dimensional, nonlinear systems due to the curse of dimensionality. This dissertation explores the path integral control framework as a scalable, sampling-based alternative. By reformulating SOC problems as expectations over stochastic trajectories, it enables efficient policy synthesis via Monte Carlo sampling and supports real-time implementation through GPU parallelization. We apply this framework to six classes of SOC problems: Chance-Constrained SOC, Stochastic Differential Games, Deceptive Control, Task Hierarchical Control, Risk Mitigation of Stealthy Attacks, and Discrete-Time LQR. A sample complexity analysis for the discrete-time case is also provided. These contributions establish a foundation for simulator-driven autonomy in complex, uncertain environments.              </td>
+            </tr>
+
+            <tr onmouseout="nerfcasting_stop()" onmouseover="nerfcasting_start()">
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='nuvo_image'><video  width=100% muted autoplay loop>
+                  <source src="images/Drunken_spider_short.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
+                  <img src='images/drunken.png' width=100%>
+                </div>
+                <script type="text/javascript">
+                  function nuvo_start() {
+                    document.getElementById('nuvo_image').style.opacity = "1";
+                  }
+        
+                  function nuvo_stop() {
+                    document.getElementById('nuvo_image').style.opacity = "0";
+                  }
+                  nuvo_stop()
+                </script>
+              </td>
+              <td style="padding:20px;width:75%;vertical-align:middle">
+        
+                  <span class="papertitle" style="text-align: justify;">Strong Duality and Dual Ascent Approach to Continuous-Time Chance-Constrained Stochastic Optimal Control</span>
+        
+                <br>
+                <strong>A. Patil</strong>,
+                A. Duarte,
+                F. Bisetti,
+                T. Tanaka
+                <em>IEEE Transactions on Automatic Control (TAC), 2027
+                   </em>
+                   <br>
+                      [<a href="https://ieeexplore.ieee.org/document/11816503">Paper</a>] 
+                <p></p>
+                <p style="text-align: justify;">
+                  The paper addresses a continuous-time continuous-space chance-constrained stochastic optimal control (SOC) problem where the probability of failure to satisfy given state constraints is explicitly bounded. We leverage the notion of exit time from continuous-time stochastic calculus to formulate a chance-constrained SOC problem. Without any conservative approximation, the chance constraint is transformed into an expectation of an indicator function which can be incorporated into the cost function by considering a dual formulation. We then express the dual function in terms of the solution to a Hamilton-Jacobi-Bellman partial differential equation parameterized by the dual variable. Under a certain assumption on the system dynamics and cost function, it is shown that a strong duality holds between the primal chance-constrained problem and its dual. The Path integral approach is utilized to numerically solve the dual problem via gradient ascent using open-loop samples of system trajectories. We present simulation studies on chance-constrained motion planning for spatial navigation of mobile robots and the solution of the path integral approach is compared with that of the finite difference method.
+                </p> 
+              </td>
             </tr>
 
  <tr onmouseout="nerfcasting_stop()" onmouseover="nerfcasting_start()">
@@ -262,46 +305,6 @@ The results demonstrate significant performance improvements, with 44.0% increas
               </td>
             </tr>
 
-            
-    <tr onmouseout="nerfcasting_stop()" onmouseover="nerfcasting_start()">
-      <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-          <div class="two" id='nuvo_image'><video  width=100% muted autoplay loop>
-          <source src="images/Drunken_spider_short.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-          </video></div>
-          <img src='images/drunken.png' width=100%>
-        </div>
-        <script type="text/javascript">
-          function nuvo_start() {
-            document.getElementById('nuvo_image').style.opacity = "1";
-          }
-
-          function nuvo_stop() {
-            document.getElementById('nuvo_image').style.opacity = "0";
-          }
-          nuvo_stop()
-        </script>
-      </td>
-      <td style="padding:20px;width:75%;vertical-align:middle">
-
-          <span class="papertitle" style="text-align: justify;">Strong Duality and Dual Ascent Approach to Continuous-Time Chance-Constrained Stochastic Optimal Control</span>
-
-        <br>
-				<strong>A. Patil</strong>,
-        A. Duarte,
-        F. Bisetti,
-				T. Tanaka
-        <em>provisionally accepted in Transactions on Automatic Control (TAC)
-           </em>
-           <br>
-              [<a href="https://arxiv.org/abs/2511.19451">arXiv</a>] 
-        <p></p>
-        <p style="text-align: justify;">
-          The paper addresses a continuous-time continuous-space chance-constrained stochastic optimal control (SOC) problem where the probability of failure to satisfy given state constraints is explicitly bounded. We leverage the notion of exit time from continuous-time stochastic calculus to formulate a chance-constrained SOC problem. Without any conservative approximation, the chance constraint is transformed into an expectation of an indicator function which can be incorporated into the cost function by considering a dual formulation. We then express the dual function in terms of the solution to a Hamilton-Jacobi-Bellman partial differential equation parameterized by the dual variable. Under a certain assumption on the system dynamics and cost function, it is shown that a strong duality holds between the primal chance-constrained problem and its dual. The Path integral approach is utilized to numerically solve the dual problem via gradient ascent using open-loop samples of system trajectories. We present simulation studies on chance-constrained motion planning for spatial navigation of mobile robots and the solution of the path integral approach is compared with that of the finite difference method.
-        </p> 
-      </td>
-    </tr>
 
 
     <tr onmouseout="flash_cache_stop()" onmouseover="flash_cache_start()">
