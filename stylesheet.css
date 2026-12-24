@@ -111,8 +111,7 @@ h2 {
 
 .one {
   width: 250px;
-  min-height: 160px; /* grows with tall thumbnails so they never spill into the next row */
-  margin: 12px 0;    /* keeps stacked thumbnails apart when descriptions are collapsed */
+  height: 160px;
   position: relative;
 }
 
@@ -133,17 +132,6 @@ h2 {
 
 span.highlight {
   background-color: #ffffd0;
-}
-
-/* ---------- Collapsible project descriptions ---------- */
-details.abstract > summary {
-  cursor: pointer;
-  color: #1772d0;
-  width: fit-content;
-}
-
-details.abstract > summary:hover {
-  color: #f09228;
 }
 /* ---------- Award styling ---------- */
 .award-line {
